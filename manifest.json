@@ -1,9 +1,10 @@
 {
-  "version": 5,
+  "version": 6,
   "updated_at": "2026-12-06",
   "files": [
     { "name": "chapter_01.json", "version": 1 },
     { "name": "chapter_02.json", "version": 1 },
+    { "name": "chapter_09.json", "version": 1 },
     { "name": "chapter_03.json", "version": 1 },
     { "name": "chapter_04.json", "version": 1 },
     { "name": "chapter_05.json", "version": 1 },
